@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G. Raj Kumar | MCA Student Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of G. Raj Kumar, an MCA student in Madurai. Visitors read about him, see his skills and three projects, and contact him by email or phone. Dark, cinematic design with a starfield, letterbox intro and a profile photo that can be uploaded.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bar t"></div><div class="bar b"></div><div class="intro">G. Raj Kumar</div>
+<canvas id="stars" aria-hidden="true"></canvas><div class="glow" id="glow"></div>
+
+<nav>
+ <a class="logo" href="#home">GRK</a>
+ <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">Menu</button>
+ <ul id="links"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<main>
+<section class="hero" id="home">
+ <div>
+  <small>Hello, I’m</small>
+  <h1><span>G. Raj</span><span>Kumar</span></h1>
+  <div class="type"><b id="typed"></b><span class="cur"></span></div>
+  <div class="btns"><a class="btn pri" href="#projects">View my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+ </div>
+ <div class="photo">
+  <div class="in">
+   <img id="pimg" alt="Portrait of G. Raj Kumar">
+   <div class="ph" id="ph" src="one.jpg"></div>
+  </div>
+
+ </div>
+</section>
+
+<section id="about">
+ <h2 class="rv">About me</h2>
+ <div class="about rv">
+  <div>
+   <p>I’m an MCA student at Sourashtra College, Madurai Kamaraj University, based in Madurai, Tamil Nadu. I build web applications and add machine learning where it makes the product more useful.</p>
+   <p>My work covers the full stack: HTML, CSS, JavaScript and React on the front end, PHP, Python and Java on the back end, and MySQL for data. My projects focus on real-time systems, from threat detection to food donation and queue management.</p>
+  </div>
+  <div class="facts">
+   <div><span>Role</span>MCA Student</div>
+   <div><span>College</span>Sourashtra College, Madurai Kamaraj University</div>
+   <div><span>Location</span>Madurai, Tamil Nadu</div>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <h2 class="rv">Skills</h2>
+ <div class="skills rv">
+  <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">PHP</span><span class="skill">Python</span><span class="skill">Java</span><span class="skill">MySQL</span><span class="skill">React</span>
+ </div>
+</section>
+
+<section id="projects">
+ <h2 class="rv">Projects</h2>
+ <div class="grid">
+<article class="card rv">
+  <h3>Smart Lost and Found System</h3>
+  <p>A web platform where users report lost or found items, and AI matches them in real time using item descriptions and images, then notifies the owner instantly.</p>
+  <div class="tags">
+    <span>AI Matching</span>
+    <span>Real-Time</span>
+    <span>PHP</span>
+    <span>MySQL</span>
+    <span>JavaScript</span>
+  </div>
+</article>
+
+<article class="card rv">
+  <h3>Face Wash Analysis</h3>
+  <p>A data analysis project that compares face wash products by ingredients, skin type suitability, price and customer reviews, with charts and insights to show which products perform best.</p>
+  <div class="tags">
+    <span>Data Analysis</span>
+    <span>Python</span>
+    <span>Pandas</span>
+    <span>Visualization</span>
+  </div>
+</article>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="rv">Let’s work together</h2>
+ <p class="rv">Open to internships, projects and conversations about software. Write to me or call.</p>
+ <div class="cl rv">
+  <a href="mailto:rajuboy17092004@gmail.com">rajuboy17092004@gmail.com</a>
+  <a href="tel:+919940787319">+91 99407 87319</a>
+ </div>
+ <div class="soc rv" id="soc"></div>
+</section>
+</main>
+<footer>© <span id="yr"></span> G. Raj Kumar · Madurai, Tamil Nadu</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
